@@ -1,0 +1,5 @@
+config_private.json
+*.pyc
+__pycache__/
+.env
+.venv/
