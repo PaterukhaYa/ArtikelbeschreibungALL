@@ -1,0 +1,25 @@
+{
+  "api": {
+    "url": "https://api.perplexity.ai/chat/completions",
+    "key": "PUT_YOUR_API_KEY_IN_config_private.json"
+  },
+  "processing": {
+    "batch_size": 16,
+    "pause_between_batches": 30,
+    "parallel_requests": 20,
+    "test_mode": false
+  },
+  "files": {
+    "input": "Artikel.xlsx",
+    "output": "output.xlsx",
+    "prompt_template": "prompt.txt"
+  },
+  "model": {
+    "name": "sonar-pro",
+    "temperature": 0.7,
+    "max_tokens": 500
+  },
+  "logging": {
+    "save_intermediate": true
+  }
+}
